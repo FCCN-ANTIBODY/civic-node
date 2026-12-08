@@ -1131,7 +1131,7 @@ the private, unredacted material a piece is built **from** — and whether any o
 someone who was not already following the author.
 
 - **~~The unredacted input has no home, and it cannot be a directory.~~** *Answered by E3
-  (`docs/proto-issues/exhibits/E3-sealed-prose.md`), and better than the answer here was.* This item
+  (`notes/civic-node/study/proto-issues/exhibits/E3-sealed-prose.md`), and better than the answer here was.* This item
   argued the input/output split had to be a **repository/bottle boundary rather than a path**,
   because a journal repo is public and path separation leaks through stray adds, retained history
   and over-eager ejection. E3 removes the need for a boundary at all: **the draft lives in the pile
@@ -1658,7 +1658,7 @@ collaboration is where "valid" stops being obvious:
    suspicious one: they are code, and D2/D3's whole posture is that code arrives as signed glove,
    never as ambient repository contents. A rule that is *data interpreted by the runtime* is a
    different and probably better answer than a rule that is *a script the runtime runs*.
-3. **What happens on a refusal?** Per `docs/proto-issues/fast-forward-bottles.md`, a bottle that does
+3. **What happens on a refusal?** Per `notes/civic-node/study/proto-issues/fast-forward-bottles.md`, a bottle that does
    not apply must be **ordinary, not an error** — most bottles a person catches will not apply to
    them. A bottle that refuses an *unauthorized* advance is a different refusal from one that simply
    does not fast-forward, and a person should be able to tell them apart.

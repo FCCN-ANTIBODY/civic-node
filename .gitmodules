@@ -16,3 +16,8 @@
 [submodule ".library-engine"]
 	path = .library-engine
 	url = https://github.com/FCCN-ANTIBODY/library.anecdote.channel
+[submodule "notes"]
+	path = notes
+	url = https://github.com/DiscoveryWritten/notes
+	branch = civic-node
+	update = none
