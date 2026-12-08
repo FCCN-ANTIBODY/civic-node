@@ -28,6 +28,7 @@ exclude:
   - .tell-engine/
   - .antidote-engine/
   - .library-engine/
+  - notes/
   - atlas/
   - tell/
   - antidote/
