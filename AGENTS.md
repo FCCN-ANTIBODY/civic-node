@@ -30,8 +30,8 @@ constellation's documentation home: the vision, the open questions, and the pipe
 ## Notes, at `notes/`
 
 [DiscoveryWritten/notes](https://github.com/DiscoveryWritten/notes) (private), on its `civic-node`
-branch, is where private studies and lab code go; nothing already public moves there; follow its `CONVENTIONS.md`. It never
-checks out by itself (`update = none`, so public CI skips it): `git submodule update --init --checkout notes`.
+branch, is where private studies and lab code go. Nothing already public moves there. Follow its
+`CONVENTIONS.md`. It never checks out by itself (`update = none`, so public CI skips it): `git submodule update --init --checkout notes`.
 
 ## The library, at `library/`
 
