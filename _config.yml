@@ -38,6 +38,7 @@ exclude:
   - README.md
   - LICENSE.md
   - AGENTS.md
+  - CLAUDE.md
   - .github
   - bin
 
