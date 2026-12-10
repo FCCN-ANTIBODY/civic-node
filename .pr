@@ -1,19 +1,36 @@
-Point Claude sessions at AGENTS.md and the civic data front door; roll the Library to its x-ray
+§AA: the goblin gets a constitution, and the two-layer model gets scoped to data piles
 
-## What this does
+Transcribes two rulings made 2026-09-21 and one tested mechanical fact. Nothing here designs — it
+records decisions and a measurement, for the operator to strike through.
 
-- **`CLAUDE.md`** is `@AGENTS.md`, so a Claude Code session here reads this repo's orientation first. Jekyll
-  excludes it the way it excludes `AGENTS.md`.
-- **`AGENTS.md`, "Notes, at `notes/`"** gains one line: the city's civic data starts at the notes front door,
-  `notes/civic-node/README.md`, and `notes/civic-node/bin/ask` says what we care about, where each stands and
-  what is next.
-- **`.library-engine`** moves from `8ede250` to `91a80eb`, its engine's current `main`. This is a fast-forward
-  bringing in Library #19 and #20: `XRAY.md`, `xray/` and `bin/xray`, where held means a hash or the bytes.
-  The civic data tools under `notes/civic-node/lab/` import that x-ray code and look for it here first.
-  Nothing else in the engine changes except two link lines and a comment in `residency.yml`.
+**The constitution requirement.** §AA made the rules machine-legible and never required them to be
+legible to a person. Now it does: a goblin ships with a CONSTITUTION in shouty prose beside the hook
+implementations, installing them is an honest visible step, and both sides read the same copy.
+*"This is not like a background check."*
+
+**Transitivity is the argument, and it is stronger than the offline one already in the doc.** A
+constitution in the tree is the only form a party who was never in the original conversation can
+check unaided — every alternative degrades on the second hop. §AA justified obeying-the-signs by
+offline operation; this survives the original parties being gone, not just the network.
+
+Also records the divestment move (sign the root, then remove your own key — self-authenticating,
+becomes a mandatory ancestor, proves declaration and never destruction) as the same act one layer
+down: removing the author from authority as publishing removes them from interpretation.
+
+**Scoping the two-layer table**, which had been reading as the universal shape: it is the *data-pile*
+case, where the point is being rewritable in a vacuum. A clone of the one branch that matters is
+under no pressure to prove provenance at every hop, so a control branch can ship long before attested
+execution is answered.
+
+**One correction, measured.** "The shape of the idea" says a repository can be configured to behave
+via hooks. `.git/hooks` is not in the object graph and survives neither a clone nor a bundle — tested
+2026-09-21, along with submodule contents (`.gitmodules` travels, the contents do not). So the goblin
+is tree-resident or it does not travel, `core.hooksPath` is the honest activation because the file you
+read is the file that runs, and that activation belongs in the constitution rather than in an
+assumption — station-node already paid for the alternative.
 
 ## Merge qualifications
 
-- [x] additive: one new file, one line pair in AGENTS.md, one exclude line, one pin
-- [x] the pin is a fast-forward (`8ede250` is an ancestor of `91a80eb`)
-- [ ] the operator's review
+- [x] additive: one new subsection pair at the end of §AA; nothing above it edited
+- [x] every claim either quoted from the operator or measured with the date
+- [ ] the operator's review — these are her rulings and her repo, transcribed
