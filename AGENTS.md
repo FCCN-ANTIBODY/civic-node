@@ -32,6 +32,8 @@ constellation's documentation home: the vision, the open questions, and the pipe
 [DiscoveryWritten/notes](https://github.com/DiscoveryWritten/notes) (private), on its `civic-node`
 branch, is where studies, drafted design work and lab code go; follow its `CONVENTIONS.md`. It never
 checks out by itself (`update = none`, so public CI skips it): `git submodule update --init --checkout notes`.
+The city's civic data starts at its front door, `notes/civic-node/README.md`, and `notes/civic-node/bin/ask`
+says what we care about, where each stands and what is next.
 
 ## The library, at `library/`
 
