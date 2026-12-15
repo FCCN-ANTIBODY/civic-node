@@ -39,6 +39,8 @@ jobs:
           submodules: recursive
       - name: Advance journal pin
         uses: ./.journal-engine/.github/actions/advance-engine
+        with:
+          track: stable
 
   atlas:
     runs-on: ubuntu-latest
