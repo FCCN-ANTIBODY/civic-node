@@ -32,6 +32,7 @@ exclude:
   - .tell-engine/
   - .antidote-engine/
   - .library-engine/
+  - .public-copy/
   - notes/
   - atlas/
   - tell/

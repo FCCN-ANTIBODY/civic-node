@@ -80,3 +80,18 @@ jobs:
           submodules: recursive
       - name: Advance antidote pin
         uses: ./.antidote-engine/.github/actions/advance-engine
+
+  public-copy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          submodules: recursive
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Advance Public Copy pin to a smoke-tested commit
+        uses: ./.public-copy/.github/actions/advance-target
