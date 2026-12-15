@@ -128,6 +128,7 @@ jobs:
         with:
           try_latest: ${{ github.ref == 'refs/heads/main' }}
           engine: .journal-engine
+          track: stable   # engine work reaches this node when it is promoted to stable, not on every push to main
 
   write-back:
     needs: build
@@ -160,7 +161,7 @@ jobs:
           # broken engine HEAD must never displace it.
           if [ "$JOURNAL_BUILT" = "latest" ] && [ -n "$JOURNAL_SHA" ]; then
             git submodule update --init --depth=1 .journal-engine
-            git -C .journal-engine fetch origin main
+            git -C .journal-engine fetch origin stable || git -C .journal-engine fetch origin main
             git -C .journal-engine checkout "$JOURNAL_SHA"
             git add .journal-engine
           fi

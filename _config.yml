@@ -83,4 +83,15 @@ og_description: >-
 
 preferences:
   dark: false
-  year: "2026"
+
+# Accent colors by year (the engine's `years:`; this list replaces its list). Undated pages wear the latest year
+# that has begun, from midnight Mountain Standard Time, so the next year can be listed before it starts.
+years_tz_offset: "-07:00"
+years:
+  - year: 2025
+    accent: "#990049"
+    bright: "var(--io)"
+  - year: 2026
+    accent: "#007d99"
+    bright: "#007d99"
+    bright_dark: "#cdf7ff"
