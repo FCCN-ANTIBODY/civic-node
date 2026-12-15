@@ -83,7 +83,6 @@ og_description: >-
 
 preferences:
   dark: false
-  year: "2026"
 
 # Accent colors by year (the engine's `years:`; this list replaces its list). Undated pages wear the latest year
 # that has begun, from midnight Mountain Standard Time, so the next year can be listed before it starts.
