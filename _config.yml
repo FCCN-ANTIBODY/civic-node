@@ -1,5 +1,9 @@
 title: ANTIBODY
 
+# This node's look: colors and type, worn over the engine's tool (face/face.css). Without it the engine renders
+# its neutral face, which has no look of its own.
+face: /face/face.css
+
 # Published origin of this node. Read by the Atlas matchmaker (atlas/bin/match via
 # .github/workflows/match.yml) as the `atlas_url` it signs into /matches.json, so this
 # self-hosted Atlas attributes matches to its own URL rather than the upstream default.

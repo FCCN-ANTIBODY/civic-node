@@ -1,0 +1,47 @@
+/* This node's face: its colors and type, worn over the Journal engine's tool.
+ *
+ * The engine ships a neutral face (.journal-engine/css/face.css) and links this file instead of it because
+ * _config.yml names it in `face:`. It defines the engine's color variables, light then dark, and the two
+ * typefaces the engine's stylesheets name. The type files are the engine's fonts/ shelf, synced in at build.
+ * This look began as the engine's own; it moved here when the engine stopped having one.
+ */
+:root {
+  --bg1: oklch(0.85 0.0197 311.86);
+  --bg2: oklch(92.486% 0.03664 17.677);
+  --io: oklch(0.569 0.19394 3.901);
+  --fg1: oklch(23.426% 0.00374 106.801);
+  --fg2: oklch(0.1076 0 0);
+  --fg-inverse: oklch(0.9039 0 0);
+  --sh: oklch(90.097% 0.03692 310.364);
+  --stroke: oklch(93.283% 0.02625 58.16);
+  --shade-hard: oklch(93.024% 0.01971 17.219 / 0.95);
+  --shade: oklch(0.9 0.004 308.29 / 28%);
+  --border: oklch(1 0 0 / 25%);
+  --accent: #990049;
+  --accent-fg: oklch(0.9054 0.0455 309.91);
+  --accent-sh: #000000a0;
+}
+:root[data-dark="true"] {
+  --bg1: oklch(0.2916 0.0197 311.86);
+  --bg2: #27364f;
+  --io: oklch(90.587% 0.08283 328.121);
+  --fg1: oklch(0.9037 0 0);
+  --fg2: oklch(90.851% 0.03973 310.167);
+  --fg-inverse: oklch(0.1076 0 0);
+  --sh: oklch(20.149% 0.01085 311.883);
+  --stroke: oklch(0.2674 0.0049 39.4);
+  --shade-hard: oklch(0.2538 0.004 308.29 / 95%);
+  --shade: oklch(0.2538 0.004 308.29 / 25%);
+  --border: oklch(0 0 0 / 25%);
+}
+
+@font-face {
+  font-family: JournalFont;
+  src: url('/fonts/marlboro.regular.ttf') format('truetype');
+  font-display: swap;
+}
+@font-face {
+  font-family: ArticleFont;
+  src: url('/fonts/playfair-display.regular.ttf') format('truetype');
+  font-display: swap;
+}
