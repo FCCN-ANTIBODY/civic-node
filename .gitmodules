@@ -21,3 +21,7 @@
 	url = https://github.com/DiscoveryWritten/notes
 	branch = civic-node
 	update = none
+[submodule ".public-copy"]
+	path = .public-copy
+	url = https://github.com/FCCN-ANTIBODY/public-copy
+	branch = main

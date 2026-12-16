@@ -3,7 +3,8 @@
 This repository is one **Civic Node**: a single installation meant to be copied — the workspace
 that self-hosts all three roles (its own Atlas, its own Tell, publishing through Journal) and
 fronts data-piles, coordinating the engines as hidden submodules (`.atlas-engine/`,
-`.tell-engine/`, `.journal-engine/`, `.antidote-engine/`, `.library-engine/`). It is also the
+`.tell-engine/`, `.journal-engine/`, `.antidote-engine/`, `.library-engine/`), and pins targets it
+promotes, like `.public-copy/`, only to commits that pass their own smoke test. It is also the
 constellation's documentation home: the vision, the open questions, and the pipeline walk live here.
 
 ## Where the truth is, in reading order
