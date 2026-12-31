@@ -34,6 +34,11 @@
   --shade: oklch(0.2538 0.004 308.29 / 25%);
   --border: oklch(0 0 0 / 25%);
 }
+/* 2027 is pale, so its labels take dark text. */
+[data-year="2027"] {
+  --accent-fg: #3d1600;
+  --accent-sh: #ffffff70;
+}
 
 @font-face {
   font-family: JournalFont;
