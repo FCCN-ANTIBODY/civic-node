@@ -96,3 +96,7 @@ years:
     accent: "#007d99"
     bright: "#007d99"
     bright_dark: "#cdf7ff"
+  - year: 2027
+    accent: "#e8590c"
+    bright: "#c74a00"
+    bright_dark: "#ffc799"
