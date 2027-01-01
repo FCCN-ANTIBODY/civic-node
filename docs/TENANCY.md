@@ -50,8 +50,8 @@ boundary. The same gap has a second, independent consequence the credential stor
 **browser storage.** anecdote.channel's offline origin wants to keep a thin, mergeable index of every
 civic-node/Tell/Atlas it's attached to, and eventually to shard what it locally keeps by which one
 that data came from
-([`anecdote …/docs/atlas-index.md`](https://github.com/FCCN-ANTIBODY/anecdote.channel/blob/main/docs/atlas-index.md);
-[`anecdote …/docs/consent-and-nonce.md`](https://github.com/FCCN-ANTIBODY/anecdote.channel/blob/main/docs/consent-and-nonce.md)
+([`anecdote …/docs/atlas-index.md`](https://github.com/FCCN-ANTIBODY/anecdote.channel/blob/63e4d74a35f9985758bdf0fdb250d0c95f973355/docs/atlas-index.md);
+[`anecdote …/docs/consent-and-nonce.md`](https://github.com/FCCN-ANTIBODY/anecdote.channel/blob/63e4d74a35f9985758bdf0fdb250d0c95f973355/docs/consent-and-nonce.md)
 → "Trove scale"). Without separate registrable domains, every chapter sharing the canonical
 multi-tenant host also shares **one browser storage quota group** (Chromium/Firefox group by
 registrable domain — a shared ceiling, evicted LRU against that ceiling as a whole) — the same "group
@@ -88,7 +88,7 @@ data-piles. Ownership of the Tell never grants reach into any pile — the Tell 
 a digest ([`tell …/CONTRACT.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/main/CONTRACT.md)).
 The alternative — one central custodian minting for everyone, a GitHub App — was considered and
 **rejected**; the rationale is pinned in
-[`tell …/docs/submission-credential.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/main/docs/submission-credential.md)
+[`tell …/docs/submission-credential.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/957d9e93d2fd4968785d28bea4dfad4ef959c264/docs/submission-credential.md)
 → "Rejected," and this note does not reopen it.
 
 This isn't a hypothetical posture. A Tell operator likely has a data-pile mailbox **on their own
@@ -102,13 +102,13 @@ There is no such thing as a private Tell — **just a Tell with no registrants.*
 Tell's whole publicity; privacy is an empty registry, not a mode. This is what dissolves the
 "personal Tell" instinct: the Tell in your phone was never specifically personal, it was just the
 first singleton made, and a new one can be stood up beside it and used
-([`anecdote …/docs/system-viewer.md`](https://github.com/FCCN-ANTIBODY/anecdote.channel/blob/main/docs/system-viewer.md)).
+([`anecdote …/docs/system-viewer.md`](https://github.com/FCCN-ANTIBODY/anecdote.channel/blob/63e4d74a35f9985758bdf0fdb250d0c95f973355/docs/system-viewer.md)).
 
 ## The offline origin hosts many
 
 The offline origin is seeking to contain **many Tell servers that it runs — like group chats it has
 provisioned.** One device holds many Tell-twinned poll piles beside the private keyring
-([`system-viewer.md`](https://github.com/FCCN-ANTIBODY/anecdote.channel/blob/main/docs/system-viewer.md);
+([`system-viewer.md`](https://github.com/FCCN-ANTIBODY/anecdote.channel/blob/63e4d74a35f9985758bdf0fdb250d0c95f973355/docs/system-viewer.md);
 an operator who holds a pile's `TELL_QR_SECRET` runs the whole loop — author → mint → answer → host →
 tally — with the hosted Tell minting nothing). Atlases look much the same on the phone: a collection
 of workspaces. And this multi-tenant case is instructive precisely because it is the **honest** one:
@@ -209,4 +209,4 @@ poll-lifecycle issues carry [`PIPELINE.md`](PIPELINE.md):
 What follows the six slices is **Milestone: Dark Mode** — the offline origin fleshed out as its
 own category, QR exchange proven in place of the PR mechanics this note demoted, and delivery
 carried from Atlases and their friends. It is pinned at
-[`anecdote …/docs/dark-mode.md`](https://github.com/FCCN-ANTIBODY/anecdote.channel/blob/main/docs/dark-mode.md).
+[`anecdote …/docs/dark-mode.md`](https://github.com/FCCN-ANTIBODY/anecdote.channel/blob/63e4d74a35f9985758bdf0fdb250d0c95f973355/docs/dark-mode.md).

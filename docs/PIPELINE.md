@@ -58,7 +58,7 @@ For the wire-level diagrams this elaborates, see
 [`tell …/CONTRACT.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/main/CONTRACT.md),
 [`data-pile/README.md`](https://github.com/FCCN-ANTIBODY/data-pile/blob/main/README.md), and the four
 states in
-[`data-pile …/docs/lifecycle.md`](https://github.com/FCCN-ANTIBODY/data-pile/blob/main/docs/lifecycle.md).
+[`data-pile …/docs/lifecycle.md`](https://github.com/FCCN-ANTIBODY/data-pile/blob/7baa619a1d6658f85cd6054bfa2240573c5f7a04/docs/lifecycle.md).
 This doc does not redraw them; it threads them in order.
 
 ---
@@ -115,7 +115,7 @@ defining the question, and naming the pile it may flow into.
   It carries the text, options, guidance, type (`open` | `multichoice`), and a `lifecycle`
   (`round`, `opens_at`, `closes_at`, `one_per`). This is what `bin/govern` later judges against, and what
   `/polls.json` publishes as transparency. See
-  [`tell …/docs/per-poll-registry.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/main/docs/per-poll-registry.md).
+  [`tell …/docs/per-poll-registry.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/957d9e93d2fd4968785d28bea4dfad4ef959c264/docs/per-poll-registry.md).
 - **The pile declares which producers it pulls from**: `data-pile/pile.yml` `sources:` is a **list**. The
   default `tell` source is one entry; multiple producers are multiple entries, each with its own
   `branch` and `signer`. This is the mechanism that keeps a mixed bottle decodable — see step 10.
@@ -186,7 +186,7 @@ needs the Tell's delivery signer.
   registry-less recipient. Signing the payload (slices 1–2 are **built**: `bin/qr --signkey`,
   verified by `bin/authz` under namespace `tell-poll`) gives anyone-verifiable origin; the **trust-roots
   generalization and matrix tiling are unbuilt** (slices 3–4). See **§L** and
-  [`tell …/docs/qr-provenance.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/main/docs/qr-provenance.md).
+  [`tell …/docs/qr-provenance.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/957d9e93d2fd4968785d28bea4dfad4ef959c264/docs/qr-provenance.md).
 
 ---
 
@@ -205,7 +205,7 @@ and builds the reply from the QR's own params (`pile`, `poll`, `round`, `tok`, `
 thin **verbatim forward** to that runtime for QRs minted against the Tell's domain — verbatim because a
 signed poll's `sig` covers a canonical preimage of the payload, so the bytes must not re-encode in
 transit. The move is recorded in
-[`tell …/docs/answer-runtime.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/main/docs/answer-runtime.md).
+[`tell …/docs/answer-runtime.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/957d9e93d2fd4968785d28bea4dfad4ef959c264/docs/answer-runtime.md).
 
 **┄ Gap — QR expiry / pre-public pickup (§F).** The HMAC token has no intrinsic expiry (it relies on a
 `round` bump), and Phase-0 intake sits in *public* Issues for an exposure window. Narrowing that window
@@ -222,7 +222,7 @@ account posts it (the runtime builds a prefilled `issues/new` / comment link —
 and their account is the spam/cost shield), or the runtime **POSTs directly** using the QR-carried
 `TELL_POST_TOKEN` — a repo-scoped, issues-only credential that is *public by design*, for kiosk and
 no-account respondents
-([`tell …/docs/submission-credential.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/main/docs/submission-credential.md)).
+([`tell …/docs/submission-credential.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/957d9e93d2fd4968785d28bea4dfad4ef959c264/docs/submission-credential.md)).
 These are the **Computer** and **Mobile** faces of the same wire — the operating postures are pinned in
 [`tell …/keys/README.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/main/keys/README.md),
 and where the split is going is [`TENANCY.md`](TENANCY.md).
@@ -230,7 +230,7 @@ and where the split is going is [`TENANCY.md`](TENANCY.md).
 **Artifact.** Plain GitHub Issues/comments — the public mailbox. The optional `anecdote` payload is the
 egress side of [`anecdote.channel`](https://github.com/FCCN-ANTIBODY/anecdote.channel)
 (`composer/egress-github`). Submission shape:
-[`tell …/docs/issue-ingress.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/main/docs/issue-ingress.md).
+[`tell …/docs/issue-ingress.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/957d9e93d2fd4968785d28bea4dfad4ef959c264/docs/issue-ingress.md).
 
 ---
 
@@ -324,7 +324,7 @@ both streams ingest side-by-side without either clobbering the other.
   on its own `feed/<source>` branch**. The pile is the *union of the raw*, each segment carrying its own
   Tell's signature — being on more than one Tell is a sharing posture, not a different pile. This is
   exactly the multi-Tell model in
-  [`data-pile …/docs/lifecycle.md`](https://github.com/FCCN-ANTIBODY/data-pile/blob/main/docs/lifecycle.md)
+  [`data-pile …/docs/lifecycle.md`](https://github.com/FCCN-ANTIBODY/data-pile/blob/7baa619a1d6658f85cd6054bfa2240573c5f7a04/docs/lifecycle.md)
   "Multiple Tells, one pile."
 
 Decode is a **pile-owner** capability; the Tell never holds a key that reads a digest. In a civic-node the
@@ -340,7 +340,7 @@ constituency report is a **separate** layer: the **Atlas pool** aggregates de-id
 Tell summaries and applies small-N suppression; the pile is the *second-order raw proof* that backs those
 figures (`bin/prove` discloses a forward-only checkpoint). The aggregation/reporting-law/standing
 mechanism is **┄ §C**; the locus rationale is
-[`data-pile …/docs/lifecycle.md`](https://github.com/FCCN-ANTIBODY/data-pile/blob/main/docs/lifecycle.md)
+[`data-pile …/docs/lifecycle.md`](https://github.com/FCCN-ANTIBODY/data-pile/blob/7baa619a1d6658f85cd6054bfa2240573c5f7a04/docs/lifecycle.md)
 "The pile's role in reporting."
 
 ---
