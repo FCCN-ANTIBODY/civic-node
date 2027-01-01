@@ -10,7 +10,7 @@ It is **doc-only**: it composes [`PIPELINE.md`](PIPELINE.md) (the walked lifecyc
 [`TENANCY.md`](TENANCY.md) (where the GitHub route is going), and
 [`tell …/keys/README.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/main/keys/README.md)
 (the three postures). Marks: **─** built · **┄ §X** open, cited into
-[`OPEN-QUESTIONS.md`](../OPEN-QUESTIONS.md). Slice numbers refer to the rework road
+[`OPEN-QUESTIONS.md`](https://github.com/FCCN-ANTIBODY/civic-node/blob/424c81708e32866ff1ecf3eac1835eb881aa3c21/OPEN-QUESTIONS.md). Slice numbers refer to the rework road
 ([`TENANCY.md`](TENANCY.md) → "The road", issues #57–#62).
 
 **The shape to notice before the detail:** the routes converge at exactly **one point —

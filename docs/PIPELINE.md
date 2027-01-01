@@ -6,7 +6,7 @@ owner decodes the answers" — naming the exact workflow, script, or file that p
 
 [`VISION.md`](../VISION.md) says *why* the constellation is shaped this way; the per-repo
 `CONSTITUTION.md`/`CONTRACT.md` files say *what each part attests and how it talks*;
-[`OPEN-QUESTIONS.md`](../OPEN-QUESTIONS.md) tracks *what is not yet wired*. This file is the
+[`OPEN-QUESTIONS.md`](https://github.com/FCCN-ANTIBODY/civic-node/blob/424c81708e32866ff1ecf3eac1835eb881aa3c21/OPEN-QUESTIONS.md) tracks *what is not yet wired*. This file is the
 **connective tissue** between them: the operational order, with the gaps drawn as dotted lines that cite
 the open question they belong to.
 
@@ -15,7 +15,7 @@ the open question they belong to.
 - **─ solid line** — wired and testable today. The named artifact does the step.
 - **┄ dotted line** — a gap: either an **operator chore** (a hand-done act nothing composes yet) or
   **unbuilt** (referenced but not present). Every dotted line cites a section of
-  [`OPEN-QUESTIONS.md`](../OPEN-QUESTIONS.md) and names the **bridge** that would close it.
+  [`OPEN-QUESTIONS.md`](https://github.com/FCCN-ANTIBODY/civic-node/blob/424c81708e32866ff1ecf3eac1835eb881aa3c21/OPEN-QUESTIONS.md) and names the **bridge** that would close it.
 - **⚑ owner-gated** — needs a secret, a manual merge, or an out-of-band (IRL) check. These are the acts
   that *must* sit on the operator's side; they are summarized in one place under
   [Owner-gated acts](#owner-gated-acts-the-operators-side).

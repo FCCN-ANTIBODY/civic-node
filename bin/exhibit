@@ -108,7 +108,6 @@ def raw_dir(name):
 def load_export(name):
     d = raw_dir(name)
     # Only files the exporter wrote: those carry a "[channel-id].html" suffix.
-    # This excludes our own built page and any stray artefacts in the dir.
     files = [f for f in sorted(glob(os.path.join(d, "*.html"))) if id_from_name(f)]
     if not files:
         sys.exit("exhibit: no export in %s — run `exhibit build` first" % d)

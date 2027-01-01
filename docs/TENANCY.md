@@ -2,7 +2,7 @@
 
 This is a **direction note, doc-only**: it captures where the GitHub-side ("Computer") pipeline is
 going and builds nothing; every unbuilt mechanism cites
-[`OPEN-QUESTIONS.md`](../OPEN-QUESTIONS.md) **§P**. [`VISION.md`](../VISION.md) says why the
+[`OPEN-QUESTIONS.md`](https://github.com/FCCN-ANTIBODY/civic-node/blob/424c81708e32866ff1ecf3eac1835eb881aa3c21/OPEN-QUESTIONS.md) **§P**. [`VISION.md`](../VISION.md) says why the
 constellation is shaped this way; [`PIPELINE.md`](PIPELINE.md) walks today's operational order; the
 Tell's operating postures — Hosted, Computer, Mobile — are pinned in
 [`tell …/keys/README.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/main/keys/README.md).
@@ -122,7 +122,7 @@ The GitHub PR pipeline for consent — propose, then a human merges — is repre
 offline-origin model by **exchanging QR scans: open and merge, entirely between offline origins that
 just exchanged id and receipt data.** This re-represents the registration idiom, it does not replace
 it; the idiom family (canonical `bin/register` and its descendants) is inventoried at
-[`OPEN-QUESTIONS.md`](../OPEN-QUESTIONS.md) **§B**. The exchange itself is **built** (rework
+[`OPEN-QUESTIONS.md`](https://github.com/FCCN-ANTIBODY/civic-node/blob/424c81708e32866ff1ecf3eac1835eb881aa3c21/OPEN-QUESTIONS.md) **§B**. The exchange itself is **built** (rework
 slice 4): anecdote's
 [`composer/register-exchange.mjs`](https://github.com/FCCN-ANTIBODY/anecdote.channel/blob/main/composer/register-exchange.mjs)
 carries all four family members as signed envelope + consent receipt, re-verifiable by anyone with
@@ -176,7 +176,7 @@ what that table doesn't cover are the **constellation-level** credentials this w
 ## Unbuilt, tracked
 
 Everything this note points at that does not exist yet lives in
-[`OPEN-QUESTIONS.md`](../OPEN-QUESTIONS.md) **§P**: multi-tenant secret custody; host-minted
+[`OPEN-QUESTIONS.md`](https://github.com/FCCN-ANTIBODY/civic-node/blob/424c81708e32866ff1ecf3eac1835eb881aa3c21/OPEN-QUESTIONS.md) **§P**: multi-tenant secret custody; host-minted
 credentials; key-reuse rules; rented pile provisioning (and the missing single-tenant automation
 beneath it); spec-or-attestation for third-party pile-managers; the offline representation of
 PR-consent; and `age-keygen` without a VPS.

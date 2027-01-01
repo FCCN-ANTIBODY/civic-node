@@ -5,7 +5,7 @@ that self-hosts all three roles (its own Atlas, its own Tell, publishing through
 fronts data-piles, coordinating the engines as hidden submodules (`.atlas-engine/`,
 `.tell-engine/`, `.journal-engine/`, `.antidote-engine/`, `.library-engine/`), and pins targets it
 promotes, like `.public-copy/`, only to commits that pass their own smoke test. It is also the
-constellation's documentation home: the vision, the open questions, and the pipeline walk live here.
+constellation's documentation home: the vision and the pipeline walk live here, the open questions in its notes.
 
 ## Where the truth is, in reading order
 
@@ -20,7 +20,7 @@ constellation's documentation home: the vision, the open questions, and the pipe
    ([`VISION.md`](VISION.md), each repo's `ROADMAP.md`). Drafted design work, studies and lab
    code go to `notes/` (below), and orientation content belongs in each repo's `AGENTS.md`, not in
    pinned issues.
-3. **The deferred half lives in one place** — [`OPEN-QUESTIONS.md`](OPEN-QUESTIONS.md), the only
+3. **The deferred half lives in one place** — [`OPEN-QUESTIONS.md`](notes/civic-node/study/OPEN-QUESTIONS.md), the only
    open-questions list for the whole constellation. Record a deferral there so a solved item
    drops away from one file without rewriting vision prose.
 4. **The whole picture, then the wire.** [`VISION.md`](VISION.md) is the constellation stated
@@ -35,6 +35,9 @@ branch, is where studies, drafted design work and lab code go; follow its `CONVE
 checks out by itself (`update = none`, so public CI skips it): `git submodule update --init --checkout notes`.
 The city's civic data starts at its front door, `notes/civic-node/README.md`, and `notes/civic-node/bin/ask`
 says what we care about, where each stands and what is next.
+
+Comments in code and config are one line. Anything longer goes in `notes/civic-node/comments/`, one note per source file at
+the same path, which is where the long comments that used to be here went.
 
 ## The library, at `library/`
 
@@ -117,4 +120,4 @@ capability should land as offline-origin code first, with the workflow as its de
 The engine actions this workspace composes (`antibody.yml`): the journal build + widget bake, the
 tell ingress/deliver, the atlas match/widget, the antidote intake/heartbeat, and the
 `advance-engine`/`advance-submodules` pin-rollers. The two operator notes —
-`NONPROFIT.draft-0.md` and `ANTIDOTE.draft-0.md` — are draft-zero on purpose.
+`NONPROFIT.draft-0.md` and `ANTIDOTE.draft-0.md`, in `notes/civic-node/study/` — are draft-zero on purpose.

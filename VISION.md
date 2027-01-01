@@ -108,7 +108,7 @@ constitutions copied — plural on purpose, so governance cannot be captured —
 that must *not* fork: a tool can only be trusted if it is uniform, loaded cold, and unambiguous about
 what it can do. The rules are many so no one can seize them; the instrument is one so everyone can trust
 it — supplied authoritatively from the channel itself rather than vendored per node (see
-[`OPEN-QUESTIONS.md`](OPEN-QUESTIONS.md) §O).
+[`OPEN-QUESTIONS.md`](https://github.com/FCCN-ANTIBODY/civic-node/blob/424c81708e32866ff1ecf3eac1835eb881aa3c21/OPEN-QUESTIONS.md) §O).
 
 ## What this workspace is
 
@@ -132,7 +132,7 @@ license **only if you attribute yourself as the author**.
 ## Where the rest lives
 
 - The deferred half of every design — the open promises and functionality gaps, with what each one
-  blocks — is gathered in [`OPEN-QUESTIONS.md`](OPEN-QUESTIONS.md). It is the only such list; this
+  blocks — is gathered in [`OPEN-QUESTIONS.md`](https://github.com/FCCN-ANTIBODY/civic-node/blob/424c81708e32866ff1ecf3eac1835eb881aa3c21/OPEN-QUESTIONS.md). It is the only such list; this
   document and the constitutions state the design as intent, and the open questions track what is not
   yet wired, so a solved item drops away there without disturbing the vision here.
 - The operational order — the **poll lifecycle walked literally**, naming the exact workflow or file

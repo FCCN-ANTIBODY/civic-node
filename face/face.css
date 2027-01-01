@@ -1,10 +1,4 @@
-/* This node's face: its colors and type, worn over the Journal engine's tool.
- *
- * The engine ships a neutral face (.journal-engine/css/face.css) and links this file instead of it because
- * _config.yml names it in `face:`. It defines the engine's color variables, light then dark, and the two
- * typefaces the engine's stylesheets name. The type files are the engine's fonts/ shelf, synced in at build.
- * This look began as the engine's own; it moved here when the engine stopped having one.
- */
+/* This node's face: its colors and type, worn over the Journal engine's tool. */
 :root {
   --bg1: oklch(0.85 0.0197 311.86);
   --bg2: oklch(92.486% 0.03664 17.677);

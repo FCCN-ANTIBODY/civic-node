@@ -92,4 +92,4 @@ Plainly, because a catalogue that overstates itself has failed at the one thing 
 | What do the category words mean? | [`CATEGORIES.md`](https://github.com/FCCN-ANTIBODY/library.anecdote.channel/blob/main/CATEGORIES.md) |
 | What does this node think it is for? | [`VISION.md`](https://github.com/FCCN-ANTIBODY/civic-node/blob/main/VISION.md) |
 | What binds this node? | [`/CONSTITUTION/`](/CONSTITUTION/) |
-| What is unsolved, constellation-wide? | [`OPEN-QUESTIONS.md`](https://github.com/FCCN-ANTIBODY/civic-node/blob/main/OPEN-QUESTIONS.md) |
+| What is unsolved, constellation-wide? | [`OPEN-QUESTIONS.md`](https://github.com/FCCN-ANTIBODY/civic-node/blob/424c81708e32866ff1ecf3eac1835eb881aa3c21/OPEN-QUESTIONS.md) |

@@ -98,8 +98,7 @@ def main():
 
     docs = {f: open(f, encoding="utf-8", errors="replace").read() for f in files}
 
-    # The parent is the file whose own id is not a message inside any other
-    # file. Every thread's id appears as its anchor message in the parent.
+    # The parent is the file whose own id is not a message inside any other file.
     parents = []
     for f in files:
         fid = id_from_name(f)

@@ -1,27 +1,16 @@
 title: ANTIBODY
 
-# This node's look: colors and type, worn over the engine's tool (face/face.css). Without it the engine renders
-# its neutral face, which has no look of its own.
+# This node's look: colors and type, worn over the engine's tool (face/face.css).
 face: /face/face.css
 
-# Published origin of this node. Read by the Atlas matchmaker (atlas/bin/match via
-# .github/workflows/match.yml) as the `atlas_url` it signs into /matches.json, so this
-# self-hosted Atlas attributes matches to its own URL rather than the upstream default.
+# Published origin of this node.
 url: "https://antibody.fort-collins.colorado.anecdote.channel"
 
-# The workspace root is the publish root. Journal prose lives at journal/ and
-# serves at /journal/ (disk path == url path; the engine ships the `journal` mount
-# default, so this node need not repeat it). Engine machinery is hidden under the
-# dotted .*-engine submodules.
+# The workspace root is the publish root.
 
-# Site-owned exclude. Declaring it here REPLACES the engine default on merge, so it
-# re-lists the engine's entries. The dotted .*-engine mounts are also auto-ignored
-# by Jekyll (dotfiles); atlas/, tell/, and antidote/ are reserved pass-through
-# prefixes, built and deployed by their own engines — never by this node's Jekyll build.
+# Site-owned exclude. Declaring it here REPLACES the engine default on merge, so it re-lists the engine's entries.
 exclude:
-  # NAME is deliberately NOT excluded — it is this node's published claim about where it belongs,
-  # and a claim nobody can fetch is not a claim. CNAME stays excluded: host plumbing, not a
-  # statement this node is making.
+  # NAME is deliberately NOT excluded.
   - CNAME
   - .bundle
   - Gemfile
@@ -55,24 +44,7 @@ civic_tag: For immediate replication
 repo_url: https://github.com/FCCN-ANTIBODY/civic-node
 repo_name: FCCN-ANTIBODY/civic-node
 
-# What the footer's Search link covers, OR'd into one GitHub code search (engine:
-# .journal-engine/_layouts/root.html). This node's own repo is here because the machinery and
-# the constitution prose live in it; `journal/autumn-ryan` is here because that is where the
-# JOURNAL lives — it was published from this repo once, and the link went on pointing at the
-# repo after the prose left for a citation journal of its own. A search that cannot reach the
-# writing is not a search of this journal.
-#
-# A name in this list is not enough on its own: the query's term is `hippocratic`, an example
-# term because an empty code search is not a valid starting state, and it matches only because
-# every repository in the constellation carries the license reference. cite-autumn-ryan
-# contained the word zero times until tiliv/cite-autumn-ryan#7 gave it a README carrying the
-# badge and the authors' clause. Add a repository here and put the license where its words are.
-#
-# Every mounted citation journal belongs in this list; today there is one. Two things this does
-# NOT solve, deferred in OPEN-QUESTIONS.md "BB": `repo:` does not follow submodules, and
-# cite-autumn-ryan is headed for exactly that — roughly ten of its pieces are to become
-# repositories of their own, at which point listing the journal here stops reaching them; and a
-# list kept by hand goes stale the first time an author is added without touching this file.
+# What the footer's Search link covers, OR'd into one GitHub code search.
 search_repos:
   - FCCN-ANTIBODY/civic-node
   - tiliv/cite-autumn-ryan
@@ -85,8 +57,7 @@ og_description: >-
 preferences:
   dark: false
 
-# Accent colors by year (the engine's `years:`; this list replaces its list). Undated pages wear the latest year
-# that has begun, from midnight Mountain Standard Time, so the next year can be listed before it starts.
+# Accent colors by year (the engine's `years:`; this list replaces its list).
 years_tz_offset: "-07:00"
 years:
   - year: 2025

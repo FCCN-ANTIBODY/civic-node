@@ -1,13 +1,6 @@
 name: "Antidote · intake door"
 
-# Run the archive intake over _data/intake-inbox.json via the naturally pinned engine:
-# verify from anyone, dedup by content-id, judge each arrival's constitution against
-# antidote.yml's declaration (admit / queue / refuse), punch cutouts onto antidote/index,
-# extend the custody ledger, stage raw admissions for the ice pile. The plaques publish
-# under the antidote/ prefix — disk path == URL path, like atlas/ and tell/ before it.
-# Manual for now — the intended trigger is the presumed PR (a teleport bundle arriving as
-# a PR whose merge IS the consent), a later slice kept out until the registration path
-# that fills the inbox exists (.antidote-engine/docs/teleport.md).
+# Run the archive intake over _data/intake-inbox.json via the naturally pinned engine.
 
 on:
   workflow_dispatch:
