@@ -15,6 +15,9 @@ fonts/
 img/
 _includes/*.html
 _includes/toc/
+# The journal maker (engine maker/ and its root service worker), synced in like the rest
+/maker/
+/maker-sw.js
 # skel pages delivered from journal/skel/
 /404.md
 /robots.txt

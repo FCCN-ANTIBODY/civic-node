@@ -73,7 +73,10 @@ jobs:
             fi
             echo "::group::$m ($path)"
             # Fetch refs + tags so both 'latest' and an arbitrary SHA resolve.
-            git -C "$path" fetch origin main --tags
+            # The journal follows the engine's stable branch (antibody.yml); 'latest' means its tip when it exists.
+            branch=main
+            if [ "$m" = journal ] && git -C "$path" ls-remote --exit-code --heads origin stable >/dev/null; then branch=stable; fi
+            git -C "$path" fetch origin "$branch" --tags
 
             if [ "$TARGET" = "latest" ]; then
               sha="$(git -C "$path" rev-parse FETCH_HEAD)"

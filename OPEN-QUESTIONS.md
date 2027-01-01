@@ -1131,7 +1131,7 @@ the private, unredacted material a piece is built **from** — and whether any o
 someone who was not already following the author.
 
 - **~~The unredacted input has no home, and it cannot be a directory.~~** *Answered by E3
-  (`docs/proto-issues/exhibits/E3-sealed-prose.md`), and better than the answer here was.* This item
+  (`notes/civic-node/study/proto-issues/exhibits/E3-sealed-prose.md`), and better than the answer here was.* This item
   argued the input/output split had to be a **repository/bottle boundary rather than a path**,
   because a journal repo is public and path separation leaks through stray adds, retained history
   and over-eager ejection. E3 removes the need for a boundary at all: **the draft lives in the pile
@@ -1658,7 +1658,7 @@ collaboration is where "valid" stops being obvious:
    suspicious one: they are code, and D2/D3's whole posture is that code arrives as signed glove,
    never as ambient repository contents. A rule that is *data interpreted by the runtime* is a
    different and probably better answer than a rule that is *a script the runtime runs*.
-3. **What happens on a refusal?** Per `docs/proto-issues/fast-forward-bottles.md`, a bottle that does
+3. **What happens on a refusal?** Per `notes/civic-node/study/proto-issues/fast-forward-bottles.md`, a bottle that does
    not apply must be **ordinary, not an error** — most bottles a person catches will not apply to
    them. A bottle that refuses an *unauthorized* advance is a different refusal from one that simply
    does not fast-forward, and a person should be able to tell them apart.
@@ -1880,3 +1880,42 @@ constitution requirement wanted anyway:
 - A wizard shipped as a submodule needs **its own bundle**; one bundle per repository. The upside is
   that the submodule boundary is then the *update* boundary, so a wizard fast-forwards independently
   of the project that links it.
+
+## CC. The build function — two local deploys look alike, and two is not enough to say why
+
+**Tier: node.** Named here so that it is not written early.
+
+Publishing that needs private reach has moved off the cloud and onto the station, and two scripts
+now do it: FC-Public-Media `contact-sheets/deploy.sh`, and NCCV-OPINION/platform `bin/deploy`
+(2026-10-17). They have the same skeleton: resolve a credential the station already holds, fetch
+with the operator's own access, gate on tests, build, upload to Cloudflare Pages. In code they
+share exactly one thing, the Keychain entry `cloudflare-api-token` that FCPM's `cf-auth.sh` keeps.
+The temptation is to lift the skeleton into a function every site calls. Not yet, because the
+three things that would decide its shape are open:
+
+1. **What a build produces.** Today, a Pages upload. Also wanted: a composite site lodged in a
+   library as an item carrying its signatures, landed rather than sideloaded, so it does not matter
+   where it came from; and an artifact published anywhere at all, so long as we can fetch it. Those
+   may be one function with three sinks or three functions, and a Pages upload cannot tell you which.
+2. **Whose access it runs on.** Both scripts reach private repositories on the operator's personal
+   GitHub credential and one personal Cloudflare login, on two stations sharing that credential for
+   now. Account provisioning for an organisation is being worked out at FCPM first. What "the
+   credential the station holds" means waits on what that settles to.
+3. **What is a fault and what is a withdrawal.** NCCV answers this for itself: an area it cannot
+   fetch stops the deploy, and withdrawal is `enabled: false`. That answer belongs to NCCV. A site
+   that cites nothing has no such distinction, and one with contributor pieces may need it twice.
+
+- **Blocks:** nothing today. Each site that needs private reach writes its own deploy, and that is
+  the intended cost until the shape shows.
+- **Not this:** a cloud runner holding a token. That is what these replaced. NCCV's
+  `SUBMODULE_TOKENS` expired on 2026-09-21, thirty days after it was set, and the site deployed an
+  empty Fort Collins, green, every week for four weeks. A cloud publisher comes back deliberately
+  or not at all.
+- **Closes when:** a third site, or the first library landing, makes it plain which half of these
+  scripts is the function and which half is the site.
+
+**Where it came from.** 2026-10-17, moving NCCV's build off GitHub Actions and onto the station
+(NCCV-OPINION/platform#26, NCCV-OPINION/cite-fort-collins#23), and noticing that the result had
+the shape of FCPM's deploy without either knowing about the other. *"There might be some sort of
+build function that we're imagining here, but I don't think we know enough about it to write one
+yet."*

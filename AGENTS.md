@@ -3,7 +3,8 @@
 This repository is one **Civic Node**: a single installation meant to be copied — the workspace
 that self-hosts all three roles (its own Atlas, its own Tell, publishing through Journal) and
 fronts data-piles, coordinating the engines as hidden submodules (`.atlas-engine/`,
-`.tell-engine/`, `.journal-engine/`, `.antidote-engine/`, `.library-engine/`). It is also the
+`.tell-engine/`, `.journal-engine/`, `.antidote-engine/`, `.library-engine/`), and pins targets it
+promotes, like `.public-copy/`, only to commits that pass their own smoke test. It is also the
 constellation's documentation home: the vision, the open questions, and the pipeline walk live here.
 
 ## Where the truth is, in reading order
@@ -16,9 +17,9 @@ constellation's documentation home: the vision, the open questions, and the pipe
    is represented, the machinery exists — compose it, don't rebuild it.
 2. **Open issues are urgent** — a live problem with the current implementation, ahead of the
    deferred backlog. Roadmapping does *not* live in issues; it lives in the documents
-   ([`VISION.md`](VISION.md), each repo's `ROADMAP.md`). Design writing is moving back into repo
-   files, off the public issue surface — `docs/proto-issues/` is the in-repo home for drafted
-   design work, and orientation content belongs in each repo's `AGENTS.md`, not in pinned issues.
+   ([`VISION.md`](VISION.md), each repo's `ROADMAP.md`). Drafted design work, studies and lab
+   code go to `notes/` (below), and orientation content belongs in each repo's `AGENTS.md`, not in
+   pinned issues.
 3. **The deferred half lives in one place** — [`OPEN-QUESTIONS.md`](OPEN-QUESTIONS.md), the only
    open-questions list for the whole constellation. Record a deferral there so a solved item
    drops away from one file without rewriting vision prose.
@@ -26,6 +27,14 @@ constellation's documentation home: the vision, the open questions, and the pipe
    once; [`docs/PIPELINE.md`](docs/PIPELINE.md) walks the poll lifecycle literally, naming the
    file behind each step; `CONSTITUTION.md` is the binding law; `docs/TENANCY.md` is the hosted
    direction.
+
+## Notes, at `notes/`
+
+[DiscoveryWritten/notes](https://github.com/DiscoveryWritten/notes) (private), on its `civic-node`
+branch, is where studies, drafted design work and lab code go; follow its `CONVENTIONS.md`. It never
+checks out by itself (`update = none`, so public CI skips it): `git submodule update --init --checkout notes`.
+The city's civic data starts at its front door, `notes/civic-node/README.md`, and `notes/civic-node/bin/ask`
+says what we care about, where each stands and what is next.
 
 ## The library, at `library/`
 
