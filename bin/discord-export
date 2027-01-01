@@ -47,9 +47,7 @@ case ${1:-} in
     local dir=${4:-$REPO}/$name
     mkdir -p "$dir"
     print -- "exporting channel $id -> $dir/ (threads included)"
-    # --include-threads makes this a MULTI-channel export (parent + each thread),
-    # so the output path must be a directory with a trailing slash. A bare
-    # filename fails with "output path is neither a directory nor a template".
+    # --include-threads makes this a MULTI-channel export.
     "$TOOL" export \
       --channel "$id" \
       --format HtmlDark \
@@ -57,10 +55,7 @@ case ${1:-} in
       --media false \
       --output "$dir/" || die "export failed"
 
-    # Newest-first. v2.46 emits `.chatlog{padding:1rem 0;...}` with no flex
-    # properties at all, so there is nothing to substitute — the rule has to be
-    # APPENDED after the bundled stylesheet, where it wins on cascade order.
-    # (Autumn documented this exact fix in the channel itself.)
+    # Newest-first. v2.46 emits `.chatlog{padding:1rem 0;...}` with no flex properties at all.
     local f n=0
     for f in "$dir"/*.html(N); do
       if grep -q 'CCGROUP-REVERSE' "$f"; then (( n++ )); continue; fi

@@ -1,25 +1,6 @@
 name: "Maintain · force module pin"
 
 # Manual escape hatch for the module-pin advance deadlock.
-#
-# The scheduled "Maintain · module pins" workflow (modules-upgrade.yml) rolls
-# each module forward by `uses:`-ing that module's *own* advance-engine action
-# over its pinned submodule path. That is normally the right thing — each module
-# supplies its own write-back logic — but it has a failure mode: if the action at
-# the *pinned* commit is broken, the job that would advance the pin to the fixed
-# commit is the very job that is broken. It cannot look forward to its own fix.
-# The pin is frozen and no amount of fixing the module's main branch helps,
-# because the workspace only ever runs the pinned version.
-#
-# This workflow is the pivot out of that hole. It deliberately does NOT depend on
-# anything inside a submodule: it runs plain git inline, so no broken submodule
-# action can deadlock it. It force-sets a submodule pin to an explicit commit SHA
-# or to the latest origin/main, with no build gate, and pushes the new pin to
-# main. After pivoting to a known-good (fixed) commit, the scheduled maintainer
-# resumes self-advancing normally.
-#
-# Typical recovery: fix the typo/bug on the module's main, then dispatch this with
-# ref=latest (or a specific SHA) to move the workspace pin onto the fixed commit.
 
 on:
   workflow_dispatch:
@@ -73,7 +54,6 @@ jobs:
             fi
             echo "::group::$m ($path)"
             # Fetch refs + tags so both 'latest' and an arbitrary SHA resolve.
-            # The journal follows the engine's stable branch (antibody.yml); 'latest' means its tip when it exists.
             branch=main
             if [ "$m" = journal ] && git -C "$path" ls-remote --exit-code --heads origin stable >/dev/null; then branch=stable; fi
             git -C "$path" fetch origin "$branch" --tags
@@ -98,9 +78,7 @@ jobs:
 
           git commit -m "ci: force module pin(s) [${MODULE} -> ${TARGET}] [skip ci]"
 
-          # Race-safe push, matching advance-engine: retry on a rejected push by
-          # rebasing onto the latest main. Each force-pin stages only the chosen
-          # submodule path(s), so a concurrent scheduled advance rebases cleanly.
+          # Race-safe push, matching advance-engine: retry on a rejected push by rebasing onto the latest main.
           pushed=
           for attempt in 1 2 3 4 5; do
             if git push origin main; then pushed=1; break; fi

@@ -1,11 +1,4 @@
-# DECLARED, BOUNDED CUSTODY of the workspace (rework slice 5, #61; the posture is
-# docs/TENANCY.md → "The collapse"). Every secret a workflow in this workspace may read is
-# declared here. Enforced by the tell engine's checker via its code-vs-data seams
-# (.tell-engine/bin/check-custody with CUSTODY_YML/WORKFLOWS_DIR pointed at THIS tree — the
-# same batteries-included pattern every engine action uses); antibody.yml runs it on build
-# once the engine pin carries it. The per-engine custody lives with each engine
-# (tell keys/custody.yml, atlas keys/custody.yml, data-pile keys/custody.yml); this file is
-# only what the WORKSPACE itself accretes.
+# DECLARED, BOUNDED CUSTODY of the workspace (rework slice 5, #61; the posture is docs/TENANCY.md → "The collapse").
 
 secrets:
   - name: TELL_SIGNER_KEY
@@ -38,5 +31,4 @@ secrets:
     holder: "repo secret, read only by journal-piece-pins.yml. OPTIONAL: unset, the roller names the stale pins and fires nothing, which is the honest state for a node that has not been granted anything"
 
 namespaces: []
-# The workspace signs nothing itself — every signature is an engine's, under the engine's
-# declared namespaces.
+# The workspace signs nothing itself — every signature is an engine's, under the engine's declared namespaces.

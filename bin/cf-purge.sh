@@ -1,24 +1,5 @@
 #!/usr/bin/env bash
 # Purge Cloudflare's cache for what a deploy actually changed.
-#
-# Precise by default: when a push touched ONLY journal/ content, purge just those
-# permalinks plus the index/sitemap pages that list them. Anything else — a
-# template/engine/_config/_data/widget change, or a run with no diff to inspect
-# (schedule / workflow_dispatch / first push) — purges the whole zone, because
-# those can change every page.
-#
-# Disk path == url path (the engine dropped the publish→journal remap), so a
-# changed file maps to its URL by just dropping index.md / .md and prepending the
-# site origin. Citation/content lives in a submodule, so a content change shows in
-# our diff only as a gitlink bump; we diff INSIDE the submodule (old pin → new pin)
-# to recover the changed pages.
-#
-# Env (set by the workflow):
-#   CLOUDFLARE_API_TOKEN  token scoped to Zone > Cache Purge   (empty => no-op)
-#   CLOUDFLARE_ZONE_ID    the zone id                          (empty => no-op)
-#   EVENT                 github.event_name
-#   BEFORE_SHA            github.event.before (push only)
-#   AFTER_SHA             github.sha
 set -uo pipefail
 
 if [ -z "${CLOUDFLARE_API_TOKEN:-}" ] || [ -z "${CLOUDFLARE_ZONE_ID:-}" ]; then

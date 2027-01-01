@@ -22,9 +22,7 @@ permalink: /scannables/
     .scannables-head h1 { margin: 0; font-size: 1.25rem; font-weight: 700; }
     .scannables-head p { margin: .35rem 0 0; color: var(--muted); font-size: .85rem; max-width: 42rem; }
 
-    /* The matrix: one photo, the whole set. auto-fit keeps the codes large and lets the
-       grid reflow to as many columns as fit — a featherweight stand-in for the denser
-       matrix layout to come. align-items:stretch keeps the panels a uniform height. */
+    /* The matrix: one photo, the whole set. auto-fit keeps the codes large and lets the grid reflow to as many… */
     .matrix {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -33,8 +31,7 @@ permalink: /scannables/
       align-items: stretch;
     }
 
-    /* Bump every code up across the set so the whole matrix stays scannable in a single
-       photo at arm's length — overrides each fragment's own 168px (higher specificity). */
+    /* Bump every code up across the set so the whole matrix stays scannable in a single photo at arm's length. */
     .matrix .anecdote-widget__qr svg { width: 240px; height: 240px; }
     .matrix .anecdote-widget { height: 100%; }
 
@@ -55,9 +52,7 @@ permalink: /scannables/
     </p>
   </header>
 
-  <!-- The set, inlined verbatim from the served fragments (the embedding the widget READMEs
-       describe). Regenerated each build by the per-engine widget actions; this page only
-       arranges them. -->
+  <!-- The set, inlined verbatim from the served fragments (the embedding the widget READMEs describe). -->
   <main class="matrix">
     {% include_relative widget/atlas.html %}
     {% include_relative widget/tell.html %}

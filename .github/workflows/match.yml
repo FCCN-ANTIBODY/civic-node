@@ -1,17 +1,6 @@
 name: "Federate · match"
 
-# Run the Atlas matchmaker over THIS node's own registries and publish matches.json —
-# the workspace acting as its own self-hosted Atlas. For each need (_data/needs.yml),
-# test candidate piles (_data/piles.yml) in the same scope for constitutional fit
-# (honest needs-judgment by default), and commit the accepted matches to matches.json,
-# which Jekyll serves at /matches.json. The asker PULLS it; this node never writes into
-# an asker.
-#
-# The work itself is atlas's reusable `match` composite action, carried in the .atlas-engine/
-# submodule (advanced by modules-upgrade.yml). This workflow just points it at this
-# node's data — the same `./.atlas-engine/.github/actions/<name>` convention modules-upgrade.yml
-# already uses for advance-engine. Set the repo variable ATLAS_MATCH_CMD to a judge
-# (agent/human) to accept matches; until then the honest default keeps matches.json empty.
+# Run the Atlas matchmaker over THIS node's own registries and publish matches.json.
 
 on:
   schedule:

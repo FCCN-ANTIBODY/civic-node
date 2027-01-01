@@ -1,17 +1,4 @@
-/* exhibit.css — the look of the exhibit, not of Discord.
- *
- * Edit this file freely and re-run `bin/exhibit theme <name>`. That re-applies
- * the theme to the already-downloaded export in seconds; it does not re-fetch
- * anything. Everything between the BEGIN/END sentinels in the built page is
- * replaced wholesale each time, so this file is the only source of truth.
- *
- * It loads AFTER the exporter's bundled stylesheet, so plain selectors win
- * without !important. Keep it that way.
- *
- * Sections:
- *   1. Page frame        2. Reading column     3. Message rows
- *   4. Threads           5. Chrome to suppress 6. Date landmarks
- */
+/* the look of the exhibit, not of Discord. */
 
 /* ---- 1. Page frame ------------------------------------------------------ */
 /* Discord's near-black is a chat affordance. An exhibit wants paper. */
@@ -75,8 +62,7 @@ body{
 .postamble{max-width:var(--measure);margin:0 auto;border-top:1px solid var(--rule);color:var(--ink-faint)}
 
 /* ---- 6. Date landmarks -------------------------------------------------- */
-/* A two-year arc needs signposts. The exporter has no date separators, so
- * these are the timestamps promoted into the margin. */
+/* A two-year arc needs signposts. */
 .chatlog__message-group:first-child{margin-top:0}
 
 /* ---- print -------------------------------------------------------------- */
