@@ -79,7 +79,7 @@ Plainly, because a catalogue that overstates itself has failed at the one thing 
 - **The engine is mounted and nothing is configured.** `.library-engine` at this root is the
   residency claim; the claim is a menu and not a startup script.
 - **`share/FCCN-ANTIBODY/` enumerates. It does not yet hold.** The distinction is the whole of
-  [`BOTTLES.md`](https://github.com/FCCN-ANTIBODY/library.anecdote.channel/blob/main/BOTTLES.md):
+  [`BOTTLES.md`](https://github.com/FCCN-ANTIBODY/library.anecdote.channel/blob/91a80eb913cb2b300dad9becf9843be97b0c7593/BOTTLES.md):
   a library that only points at things is a **catalogue**, and the claim custody is for — *this
   library has it, and has had it since then* — needs the bytes.
 - **No bottles, no pile, no atlas registration.** Honest defaults fire nothing.

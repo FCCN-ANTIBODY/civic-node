@@ -191,7 +191,7 @@ coarse gauge of its own scope; the cross-scope rollup was always a different tie
   fields and cadence an Atlas validates — and the aggregator that consumes it (same item, atlas side).
   The Tell-side declaration (`CONSTITUTION` → "I describe the transparency reports I publish") is the
   surface that contract validates.
-  - **Specified direction:** [`tell.anecdote.channel/docs/reporting.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/main/docs/reporting.md)
+  - **Specified direction:** [`tell.anecdote.channel/docs/reporting.md`](https://github.com/FCCN-ANTIBODY/tell.anecdote.channel/blob/957d9e93d2fd4968785d28bea4dfad4ef959c264/docs/reporting.md)
     (after the reporting-locus rethink, `tell.anecdote.channel#27`). A standalone Tell publishes
     nothing; *only on joining an Atlas* does it become discoverable and deliver de-identified,
     membership-tagged summaries (`tell.poll.summary/v1`: per-poll `count`, coarse option tallies,
@@ -398,7 +398,7 @@ one-way ratchet whose seed only Tell holds, so an out-of-band contribution canno
 - **Blocks:** accepting data when no Tell fronts the pile; archival imports; a contributor handing the
   owner sealed data directly; **relocating a whole pile between origins** and **clearing a space** to
   receive one.
-- **Specified (unbuilt):** [`data-pile/docs/transfer.md`](https://github.com/FCCN-ANTIBODY/data-pile/blob/main/docs/transfer.md).
+- **Specified (unbuilt):** [`data-pile/docs/transfer.md`](https://github.com/FCCN-ANTIBODY/data-pile/blob/7baa619a1d6658f85cd6054bfa2240573c5f7a04/docs/transfer.md).
   A separate `feed/drop` channel — `age`-to-recipient blocks (each under a random per-block key, itself
   `age`-wrapped) under their own signed, hash-linked manifest (no ratchet, since there is no shared
   seed), verified by a `bin/verify` variant in a distinct `data-pile-drop` signing namespace against a
@@ -1084,7 +1084,7 @@ answered what happens when the origin is gone or taken.
     **sign our clearly-poisoned artifacts**, which doubles as a **call for aid**: a
     restoration-by-update signal that something is wrong.
   - **A candidate for "the concrete queen-binding beyond CSP":** anecdote
-    [`docs/atlas-index.md`](https://github.com/FCCN-ANTIBODY/anecdote.channel/blob/main/docs/atlas-index.md)-adjacent
+    [`docs/atlas-index.md`](https://github.com/FCCN-ANTIBODY/anecdote.channel/blob/63e4d74a35f9985758bdf0fdb250d0c95f973355/docs/atlas-index.md)-adjacent
     work (anecdote#92) is shaping a dumb-shell-iframes-control-center split for its wildcard-served
     "bottle" origins — the storage-bearing page stays deliberately minimal, and any privileged logic
     lives in a separate control-center origin, invited in only as a guest iframe on the same
